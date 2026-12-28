@@ -1,0 +1,12 @@
+# Excel temp / lock files
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+*.tmp
+*.bak
+*.~lock.*
+
+# OS junk
+Thumbs.db
+.DS_Store
+Upwork_Proposal_Template.txt
